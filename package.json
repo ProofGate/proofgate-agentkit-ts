@@ -1,0 +1,70 @@
+{
+  "name": "@proofgate/agentkit",
+  "version": "1.0.0",
+  "description": "ProofGate transaction validation action provider for Coinbase AgentKit",
+  "author": "ProofGate <hello@proofgate.xyz>",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/proofgate/agentkit.git"
+  },
+  "homepage": "https://proofgate.xyz",
+  "bugs": {
+    "url": "https://github.com/proofgate/agentkit/issues"
+  },
+  "keywords": [
+    "proofgate",
+    "agentkit",
+    "coinbase",
+    "transaction-validation",
+    "security",
+    "ai-agent",
+    "blockchain",
+    "web3"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist/*",
+    "lint": "eslint -c .eslintrc.json \"src/**/*.ts\"",
+    "lint:fix": "eslint -c .eslintrc.json \"src/**/*.ts\" --fix",
+    "format": "prettier -c .prettierrc --write \"**/*.{ts,js,json,md}\"",
+    "format:check": "prettier -c .prettierrc --check \"**/*.{ts,js,json,md}\"",
+    "test": "jest --no-cache --testMatch='**/*.test.ts'",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@coinbase/agentkit": ">=0.10.0"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@coinbase/agentkit": "^0.10.4",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.2.0",
+    "reflect-metadata": "^0.2.2",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  }
+}
